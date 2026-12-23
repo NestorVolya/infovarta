@@ -9,6 +9,7 @@
 | Розділ | Адреса | Тека | Як оновлюється |
 |---|---|---|---|
 | Дашборд подій інфоВАРТА 2019–2026 | [/infovarta/](https://nestorvolya.github.io/infovarta/) | `index.html`, `img/` | один самодостатній HTML (дані, карта, зображення вбудовані); збирається з робочого проєкту дашборда командою `python build_dashboard.py --public` |
+| Відкриті дані інфоВАРТА (набори на Zenodo) | [/infovarta/dani/](https://nestorvolya.github.io/infovarta/dani/) | `dani/` | лише опубліковані набори з їхніми сторінками; збирається в `Rutenia-articles/00_shared/corpus` командою `python build_navigator.py --public <шлях до infovarta>/dani` |
 | Індекс ресурсів «Рутенії» | [/infovarta/rutenia/](https://nestorvolya.github.io/infovarta/rutenia/) | `rutenia/index.html` | автоматично з `session-handoffs` (workflow `publish-index.yml`) |
 | Робочий індекс (з паролем) | [/infovarta/rutenia/r/](https://nestorvolya.github.io/infovarta/rutenia/r/) | `rutenia/r/index.html` | те саме; вміст зашифровано (AES-256-GCM), пароля в репозиторії немає |
 | Видання циклу «Рутенія» (з паролем) | [/infovarta/rutenia/r/vydannia/](https://nestorvolya.github.io/infovarta/rutenia/r/vydannia/) | `rutenia/r/vydannia/index.html` | автоматично з `Rutenia-articles` (workflow `publish-vydannia.yml`) |
